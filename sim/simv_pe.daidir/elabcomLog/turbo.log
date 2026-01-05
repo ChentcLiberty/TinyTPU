@@ -1,0 +1,5 @@
+Command Line: /home/jjt/install/synopsys/vcs/vcs/T-2022.06/linux64/bin/elabcom -logdir /home/jjt/TinyTPU/sim/simv_pe.daidir/elabcomLog -simvdaidir /home/jjt/TinyTPU/sim/simv_pe.daidir -lib /home/jjt/TinyTPU/sim/simv_pe.daidir/work -saveLevel -elab /home/jjt/TinyTPU/sim/simv_pe.daidir/kdb -simflow -simdir /home/jjt/TinyTPU/sim/simv_pe.daidir/kdb_libs -topfile /home/jjt/TinyTPU/sim/simv_pe.daidir/.elabcomTopFile -ssv -ssy -Lf work +disable_message+C00380+C00381 +disable_message+C00388+C00389
+uname(Linux localhost.localdomain 3.10.0-1160.el7.x86_64 #1 SMP Mon Oct 19 16:18:59 UTC 2020 x86_64)
+[INFO] error/warning message 'C00388' has been suppressed.
+[INFO] error/warning message 'C00389' has been suppressed.
+au time 0.222793 0.040545 0.133477 delta 86007808 86007808 total 247087104 247087104

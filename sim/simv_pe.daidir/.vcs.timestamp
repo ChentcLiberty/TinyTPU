@@ -1,0 +1,135 @@
+0 
+37
++itf+/home/jjt/install/synopsys/vcs/vcs/T-2022.06/linux64/lib/vcsdp_lite.tab
++v2k
++vcsd1
++vpi
+-Mamsrun=
+-Masflags=
+-Mcc=gcc
+-Mcfl= -pipe -fPIC -O -I/home/jjt/install/synopsys/vcs/vcs/T-2022.06/include
+-Mcplusplus=g++
+-Mcrt0=
+-Mcrtn=
+-Mcsrc=
+-Mexternalobj=
+-Mldflags= -rdynamic
+-Mobjects= /home/jjt/install/synopsys/vcs/vcs/T-2022.06/linux64/lib/libvirsim.so /home/jjt/install/synopsys/vcs/vcs/T-2022.06/linux64/lib/liberrorinf.so /home/jjt/install/synopsys/vcs/vcs/T-2022.06/linux64/lib/libsnpsmalloc.so /home/jjt/install/synopsys/vcs/vcs/T-2022.06/linux64/lib/libvfs.so
+-Mout=simv_pe
+-Msaverestoreobj=/home/jjt/install/synopsys/vcs/vcs/T-2022.06/linux64/lib/vcs_save_restore_new.o
+-Msyslibs=/home/jjt/install/synopsys/verdi/verdi/T-2022.06/share/PLI/VCS/LINUX64/pli.a -ldl
+-Mvcsaceobjs=
+-Mxcflags= -pipe -fPIC -I/home/jjt/install/synopsys/vcs/vcs/T-2022.06/include
+-Mxllcflags=
+-P
+-Xufe=2steps
+-debug_access+all
+-fsdb
+-full64
+-gen_obj
+-kdb
+-o simv_pe
+-picarchive
+-sverilog
+-timescale=1ns/1ps
+/home/jjt/install/synopsys/vcs/vcs/T-2022.06/linux64/bin/vcs1
+simv_pe
+/home/jjt/install/synopsys/verdi/verdi/T-2022.06/share/PLI/VCS/LINUX64/verdi.tab
+../rtl/core/pe.sv
+../tb/tb_pe.sv
+81
+XMODIFIERS=@im=ibus
+XDG_VTNR=1
+XDG_SESSION_TYPE=x11
+XDG_SESSION_ID=29
+XDG_SESSION_DESKTOP=gnome-classic
+XDG_SEAT=seat0
+XDG_RUNTIME_DIR=/run/user/1000
+XDG_MENU_PREFIX=gnome-
+XDG_DATA_DIRS=/home/jjt/.local/share/flatpak/exports/share/:/var/lib/flatpak/exports/share/:/usr/local/share/:/usr/share/
+XDG_CURRENT_DESKTOP=GNOME-Classic:GNOME
+XAUTHORITY=/run/gdm/auth-for-jjt-rdKU9G/database
+WINDOWPATH=1
+VTE_VERSION=5204
+VMR_MODE_FLAG=64
+VERDI_HOME=/home/jjt/install/synopsys/verdi/verdi/T-2022.06
+VCS_PATHMAP_PRELOAD_DONE=1
+VCS_MX_HOME_INTERNAL=1
+VCS_MODE_FLAG=64
+VCS_HOME=/home/jjt/install/synopsys/vcs/vcs/T-2022.06
+VCS_EXEC_DONE=1
+VCS_DEPTH=0
+VCS_ARG_ADDED_FOR_TMP=1
+VCS_ARCH=linux64
+USE_CALIBRE_VCO=aoj
+USERNAME=jjt
+UNAME=/bin/uname
+TSMC40_HOME=/opt/pdk/tsmc40
+TOOL_HOME=/home/jjt/install/synopsys/vcs/vcs/T-2022.06/linux64
+TESSENT_HOME=/home/jjt/install/mentor/tessent_2023_1
+STARRC_HOME=/home/jjt/install/synopsys/starrc/starrc/T-2022.03-SP2
+SSH_AUTH_SOCK=/run/user/1000/keyring/ssh
+SSH_AGENT_PID=37346
+SPYGLASS_HOME=/home/jjt/install/synopsys/spyglass/spyglass/T-2022.06-1/SPYGLASS_HOME
+SNPS_VERDI_INTERNAL_LP_XML_NEW_FLOW=1
+SNPS_VCS_CLANG_PATH=/home/jjt/install/synopsys/vcs/vcs/T-2022.06/linux64/clang
+SNPS_INTERNAL_VCS_LINUX_OS=linux
+SMIC180_HOME=/opt/pdk/smic180
+SESSION_MANAGER=local/unix:@/tmp/.ICE-unix/37213,unix/unix:/tmp/.ICE-unix/37213
+SCRNAME=vcs
+SCRIPT_NAME=vcs
+SCL_HOME=/home/jjt/install/synopsys/scl/scl/2021.03
+QT_PLUGIN_PATH=/usr/lib64/kde4/plugins:/usr/lib/kde4/plugins
+QT_IM_MODULE=ibus
+QT_GRAPHICSSYSTEM_CHECKED=1
+QTLIB=/usr/lib64/qt-3.3/lib
+QTINC=/usr/lib64/qt-3.3/include
+QTDIR=/usr/lib64/qt-3.3
+PT_HOME=/home/jjt/install/synopsys/pt/prime/T-2022.03
+PROJECTS_DIR=/home/jjt/projects
+PKG_CONFIG_PATH=/opt/rh/devtoolset-11/root/usr/lib64/pkgconfig:/opt/rh/devtoolset-11/root/usr/lib64/pkgconfig
+PERL5LIB=/opt/rh/rh-git218/root/usr/share/perl5/vendor_perl:/opt/rh/rh-git218/root/usr/share/perl5/vendor_perl
+PDK_ROOT=/opt/pdk
+PCP_DIR=/opt/rh/devtoolset-11/root
+OVA_UUM=0
+MGC_LIB_PATH=/home/jjt/install/mentor/calibre/calibre2022.2/aoj_cal_2022.2_38.20/lib:/home/jjt/install/mentor/tessent_2023_1/lnx-x86/lib64:/home/jjt/install/mentor/tessent_2023_1/lnx-x86/bin64
+MFLAGS=
+MAKE_TERMOUT=/dev/pts/0
+MAKE_TERMERR=/dev/pts/0
+MAKELEVEL=1
+MAKEFLAGS=
+LESSOPEN=||/usr/bin/lesspipe.sh %s
+LC_ALL=C
+KDEDIRS=/usr
+INNOVUS_HOME=/home/jjt/install/cadence/innovus/innovus2020
+IMSETTINGS_MODULE=none
+IMSETTINGS_INTEGRATE_DESKTOP=yes
+ICC2_HOME=/home/jjt/install/synopsys/icc2/icc2/T-2022.03
+HISTCONTROL=ignoredups
+GNOME_TERMINAL_SERVICE=:1.117
+GNOME_TERMINAL_SCREEN=/org/gnome/Terminal/screen/c59ed5a9_aecd_4816_a052_102762cae6f5
+GNOME_SHELL_SESSION_MODE=classic
+GNOME_DESKTOP_SESSION_ID=this-is-deprecated
+GDM_LANG=zh_CN.UTF-8
+GDMSESSION=gnome-classic
+FM_HOME=/home/jjt/install/synopsys/fm/fm/T-2022.03
+EDA_ROOT=/opt/eda
+DESKTOP_SESSION=gnome-classic
+DC_HOME=/home/jjt/install/synopsys/dc/syn/T-2022.03-SP2
+DBUS_SESSION_BUS_ADDRESS=unix:abstract=/tmp/dbus-4vr1T6SJGV,guid=28c6b6f692d5a759a4de7121695a5aea
+COLORTERM=truecolor
+CALIBRE_HOME=/home/jjt/install/mentor/calibre/calibre2022.2/aoj_cal_2022.2_38.20
+0
+0
+4
+1767573018 ../tb/tb_pe.sv
+1767573009 ../rtl/core/pe.sv
+1653825972 /home/jjt/install/synopsys/verdi/verdi/T-2022.06/share/PLI/VCS/LINUX64/verdi.tab
+1654052745 /home/jjt/install/synopsys/vcs/vcs/T-2022.06/linux64/lib/vcsdp_lite.tab
+4
+1654054205 /home/jjt/install/synopsys/vcs/vcs/T-2022.06/linux64/lib/libvirsim.so
+1654053585 /home/jjt/install/synopsys/vcs/vcs/T-2022.06/linux64/lib/liberrorinf.so
+1654053489 /home/jjt/install/synopsys/vcs/vcs/T-2022.06/linux64/lib/libsnpsmalloc.so
+1654053565 /home/jjt/install/synopsys/vcs/vcs/T-2022.06/linux64/lib/libvfs.so
+1767575277 simv_pe.daidir
+-1 partitionlib

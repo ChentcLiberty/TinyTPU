@@ -1,0 +1,9 @@
+{"vcs1":{"timestamp_begin":1767575270.784087705, "rt":3.17, "ut":0.86, "st":1.28}}
+{"vcselab":{"timestamp_begin":1767575274.082214461, "rt":2.42, "ut":0.52, "st":0.46}}
+{"link":{"timestamp_begin":1767575276.618415219, "rt":0.48, "ut":0.26, "st":0.18}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1767575269.937658029}
+{"VCS_COMP_START_TIME": 1767575269.937658029}
+{"VCS_COMP_END_TIME": 1767575277.393060484}
+{"VCS_USER_OPTIONS": "-full64 -sverilog +v2k -timescale=1ns/1ps -debug_access+all -kdb ../rtl/core/pe.sv ../tb/tb_pe.sv -o simv_pe"}
+{"vcs1": {"peak_mem": 515268}}
+{"stitch_vcselab": {"peak_mem": 347392}}
